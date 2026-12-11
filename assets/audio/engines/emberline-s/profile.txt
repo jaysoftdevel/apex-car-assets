@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 3.6 L, 6 cylinders, boxer exhaust.
+both 760 idle.wav
+coast 1976 coast-low.wav
+coast 3648 coast-mid.wav
+coast 6004 coast-high.wav
+pull 1824 pull-low.wav
+pull 3648 pull-mid.wav
+pull 5624 pull-high.wav
+pull 7296 pull-redline.wav

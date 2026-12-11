@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 5.2 L, 10 cylinders, v10 exhaust.
+both 850 idle.wav
+coast 2288 coast-low.wav
+coast 4224 coast-mid.wav
+coast 6952 coast-high.wav
+pull 2112 pull-low.wav
+pull 4224 pull-mid.wav
+pull 6512 pull-high.wav
+pull 8448 pull-redline.wav

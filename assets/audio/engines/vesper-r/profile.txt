@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 3.0 L, 6 cylinders, inline exhaust.
+both 770 idle.wav
+coast 1950 coast-low.wav
+coast 3600 coast-mid.wav
+coast 5925 coast-high.wav
+pull 1800 pull-low.wav
+pull 3600 pull-mid.wav
+pull 5550 pull-high.wav
+pull 7200 pull-redline.wav

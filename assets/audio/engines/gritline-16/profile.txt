@@ -1,0 +1,9 @@
+APEX_ENGINE_AUDIO 1
+both 790 idle.wav
+pull 1610 pull-low.wav
+pull 2760 pull-mid.wav
+pull 4040 pull-upper-mid.wav
+pull 5600 pull-high.wav
+coast 1530 coast-low.wav
+coast 3370 coast-mid.wav
+lift 4450 lift.wav

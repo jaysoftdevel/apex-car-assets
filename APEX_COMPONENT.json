@@ -1,0 +1,8 @@
+{
+  "component": "car-assets",
+  "version": "0.0.1",
+  "description": "Vehicle GLB files, engine recordings, and Blender authoring projects",
+  "packs": [
+    "relay-vehicles.pak"
+  ]
+}

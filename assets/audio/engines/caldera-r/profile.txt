@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 2.0 L, 4 cylinders, inline exhaust.
+both 820 idle.wav
+coast 1872 coast-low.wav
+coast 3456 coast-mid.wav
+coast 5688 coast-high.wav
+pull 1728 pull-low.wav
+pull 3456 pull-mid.wav
+pull 5328 pull-high.wav
+pull 6912 pull-redline.wav

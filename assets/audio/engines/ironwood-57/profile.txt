@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 5.7 L, 8 cylinders, cross exhaust.
+both 720 idle.wav
+coast 1612 coast-low.wav
+coast 2976 coast-mid.wav
+coast 4898 coast-high.wav
+pull 1488 pull-low.wav
+pull 2976 pull-mid.wav
+pull 4588 pull-high.wav
+pull 5952 pull-redline.wav
