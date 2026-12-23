@@ -1,0 +1,10 @@
+APEX_ENGINE_AUDIO 1
+# Original synthesised combustion. 5.5 L, 8 cylinders, flat8 exhaust.
+both 930 idle.wav
+coast 2262 coast-low.wav
+coast 4176 coast-mid.wav
+coast 6873 coast-high.wav
+pull 2088 pull-low.wav
+pull 4176 pull-mid.wav
+pull 6438 pull-high.wav
+pull 8352 pull-redline.wav
