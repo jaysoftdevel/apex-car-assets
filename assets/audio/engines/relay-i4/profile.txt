@@ -1,0 +1,11 @@
+APEX_ENGINE_AUDIO 1
+# Original dyno-style engine effects. Calibrated by firing order.
+both 780 idle.wav
+pull 1840 pull-1840.wav
+pull 2920 pull-2920.wav
+pull 4130 pull-4130.wav
+pull 5450 pull-5450.wav
+pull 6300 pull-6300.wav
+coast 2780 coast-2780.wav
+coast 4450 coast-4450.wav
+lift 5200 lift.wav
