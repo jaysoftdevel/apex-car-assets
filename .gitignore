@@ -3,6 +3,3 @@
 /.vs/
 __pycache__/
 *.pyc
-assets/vehicles/NPC
-assets/vehicles/player
-assets/vehicles/PT
