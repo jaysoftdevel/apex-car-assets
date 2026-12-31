@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "massKg": 1245,
+  "frontWeightFraction": 0.612,
+  "fuelTankLitres": 46,
+  "engine": {
+    "layout": "inline",
+    "position": "front",
+    "cylinders": 4,
+    "rotors": 0,
+    "displacementCc": 1598,
+    "valves": 16,
+    "induction": "turbo",
+    "turboBoostBar": 1.04,
+    "supercharger": {
+      "level": 0,
+      "sizeCcPerRev": 0,
+      "boostBar": 0
+    },
+    "powerKw": 151,
+    "powerPs": 205.3,
+    "powerRpm": 5950,
+    "torqueNm": 275,
+    "torqueRpm": 2500,
+    "idleRpm": 790,
+    "redlineRpm": 6800
+  },
+  "drivetrain": {
+    "drive": "FWD",
+    "frontTorqueFraction": 1,
+    "transmission": "MT",
+    "gears": [
+      3.54,
+      2.05,
+      1.4,
+      1.06,
+      0.87,
+      0.72
+    ],
+    "finalDrive": 3.87,
+    "reverseRatio": 3.42,
+    "shiftSeconds": 0.178
+  },
+  "suspension": {
+    "springRateNPerM": 35200,
+    "loweringMm": [
+      0,
+      12,
+      24,
+      34
+    ]
+  }
+}

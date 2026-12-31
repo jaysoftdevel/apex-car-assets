@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "massKg": 1465,
+  "frontWeightFraction": 0.391,
+  "fuelTankLitres": 68,
+  "engine": {
+    "layout": "boxer",
+    "position": "rear",
+    "cylinders": 6,
+    "rotors": 0,
+    "displacementCc": 3745,
+    "valves": 24,
+    "induction": "twin-turbo",
+    "turboBoostBar": 1.28,
+    "supercharger": {
+      "level": 0,
+      "sizeCcPerRev": 0,
+      "boostBar": 0
+    },
+    "powerKw": 456,
+    "powerPs": 619.99,
+    "powerRpm": 6750,
+    "torqueNm": 735,
+    "torqueRpm": 3100,
+    "idleRpm": 820,
+    "redlineRpm": 7600
+  },
+  "drivetrain": {
+    "drive": "RWD",
+    "frontTorqueFraction": 0,
+    "transmission": "MT",
+    "gears": [
+      3.69,
+      2.12,
+      1.55,
+      1.23,
+      1.02,
+      0.84,
+      0.7
+    ],
+    "finalDrive": 3.44,
+    "reverseRatio": 3.42,
+    "shiftSeconds": 0.128
+  },
+  "suspension": {
+    "springRateNPerM": 51800,
+    "loweringMm": [
+      0,
+      6,
+      13,
+      19
+    ]
+  }
+}

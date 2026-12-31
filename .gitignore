@@ -3,5 +3,7 @@
 /.vs/
 __pycache__/
 *.pyc
-/assets/vehicles/player
+/assets/vehicles/player/**
+!/assets/vehicles/player/**/
+!/assets/vehicles/player/**/*.stats.json
 /assets/vehicles/NPC
